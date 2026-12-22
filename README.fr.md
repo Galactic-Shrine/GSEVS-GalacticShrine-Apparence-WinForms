@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Apparence-WinForms`
 
 Adaptateur Windows Forms du moteur d’apparence GSEVS.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation

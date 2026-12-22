@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Apparence-WinForms`
 
 Windows Forms adapter for the GSEVS appearance engine.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
