@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Tests/**</DefaultItemExcludes>
+		<Nullable>enable</Nullable>
+		<TargetFrameworks>$(FrameworksSystem)</TargetFrameworks>
+		<UseWindowsForms>true</UseWindowsForms>
+		<Product>$(AssemblyName.Replace("GalacticShrine", $(Authors)).Replace(".", " ")) $(Product)</Product>
+		<AssemblyTitle>$(Product)</AssemblyTitle>
+		<Description>⋞Galactic-Shrine⋟ Apparence - adaptateur WinForms.</Description>
+		<AssemblyVersion>1.0.0.4</AssemblyVersion>
+		<FileVersion>$(AssemblyVersion)</FileVersion>
+		<Version>$(AssemblyVersion)</Version>
+		<Configurations>Debug;Patch Correctif;Minor;Major;Release</Configurations>
+		<PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="..\..\..\LICENSE.md">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="Themes\*.GsP">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Themes\Sombre\**\*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="Themes\Lumineux\**\*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\GalacticShrine.Apparence\GalacticShrine.Apparence.csproj" />
+		<ProjectReference Include="..\GalacticShrine.Configuration.Apparence\GalacticShrine.Configuration.Apparence.csproj" />
+		<ProjectReference Include="..\GalacticShrine.Pack\GalacticShrine.Pack.csproj" />
+		<ProjectReference Include="..\GalacticShrine\GalacticShrine.csproj" />
+		<ProjectReference Include="..\GalacticShrine.Images\GalacticShrine.Images.csproj" />
+	</ItemGroup>
+
+</Project>
